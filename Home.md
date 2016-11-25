@@ -1,6 +1,8 @@
-# Welcome to the TextViewPlus wiki!
+# Welcome to the TextViewPlus wiki! :heavy_plus_sign: :heavy_plus_sign: :heavy_plus_sign: 
 
-* phelat.TextView.Plus
-* phelat.Button.Plus
+### put your font in assets directory of your project and select the widget you want :
 
-_choose the widget you wan't_
+* [phelat.TextView.Plus](https://github.com/PHELAT/TextViewPlus/wiki/TextViewPlus)
+* [phelat.Button.Plus](https://github.com/PHELAT/TextViewPlus/wiki/ButtonPlus)
+
+_choose the widget you want_
