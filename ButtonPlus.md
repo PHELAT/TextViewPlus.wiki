@@ -14,5 +14,5 @@ also you can use this widget in your java class
 
 ```java
 phelat.Button.Plus buttonPlus = (phelat.Button.Plus) findViewById(R.id.yourPlusButton);
-buttonPlus.setFont(getApplicationContext(), "Font name in assets folder");
+buttonPlus.setFont("Font name in assets folder");
 ```
