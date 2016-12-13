@@ -14,5 +14,5 @@ also you can use this widget in your java class
 
 ```java
 phelat.TextView.Plus textViewPlus = (phelat.TextView.Plus) findViewById(R.id.yourPlusTextView);
-textViewPlus.setFont(getApplicationContext(), "Font name in assets folder");
+textViewPlus.setFont("Font name in assets folder");
 ```
