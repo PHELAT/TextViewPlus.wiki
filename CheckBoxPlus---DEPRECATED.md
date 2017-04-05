@@ -1,4 +1,4 @@
-# CheckBox PLUS
+# CheckBox PLUS - DEPRECATED
 
 ```xml
     <phelat.CheckBox.Plus
