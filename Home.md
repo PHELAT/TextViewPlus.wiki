@@ -10,6 +10,12 @@
 
 _choose the widget you want_
 
+and then call this method in onTerminate method inside your application class : 
+
+```java
+Plus.unleash();
+```
+
 ## Deprecated :
 * [phelat.TextView.Plus](https://github.com/PHELAT/TextViewPlus/wiki/TextViewPlus)
 * [phelat.Button.Plus](https://github.com/PHELAT/TextViewPlus/wiki/ButtonPlus)
