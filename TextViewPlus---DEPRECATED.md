@@ -1,4 +1,4 @@
-# TextView PLUS
+# TextView PLUS - DEPRECATED
 
 ```xml
     <phelat.TextView.Plus
