@@ -1,4 +1,4 @@
-# EditText PLUS
+# EditText PLUS - DEPRECATED
 
 ```xml
     <phelat.EditText.Plus
