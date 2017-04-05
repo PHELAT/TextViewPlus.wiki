@@ -1,4 +1,4 @@
-# Button PLUS
+# Button PLUS - DEPRECATED
 
 ```xml
     <phelat.Button.Plus
