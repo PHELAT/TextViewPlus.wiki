@@ -2,11 +2,11 @@
 
 ### put your font in assets directory of your project and select the widget you want :
 
-* [phelat.widget.PlusTextView](https://github.com/PHELAT/TextViewPlus/wiki/TextViewPlus)
-* [phelat.widget.PlusButton](https://github.com/PHELAT/TextViewPlus/wiki/ButtonPlus)
-* [phelat.widget.PlusEditText](https://github.com/PHELAT/TextViewPlus/wiki/EditTextPlus)
-* [phelat.widget.PlusCheckBox](https://github.com/PHELAT/TextViewPlus/wiki/CheckBoxPlus)
-* [phelat.widget.PlusProgressDialog](https://github.com/PHELAT/TextViewPlus/wiki/CheckBoxPlus)
+* [phelat.widget.PlusTextView](https://github.com/PHELAT/TextViewPlus/wiki/PlusTextView)
+* [phelat.widget.PlusButton](https://github.com/PHELAT/TextViewPlus/wiki/PlusButton)
+* [phelat.widget.PlusEditText](https://github.com/PHELAT/TextViewPlus/wiki/PlusEditText)
+* [phelat.widget.PlusCheckBox](https://github.com/PHELAT/TextViewPlus/wiki/PlusCheckBox)
+* [phelat.widget.PlusProgressDialog](https://github.com/PHELAT/TextViewPlus/wiki/PlusProgressDialog)
 
 _choose the widget you want_
 
